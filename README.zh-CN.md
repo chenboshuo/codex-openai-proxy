@@ -110,6 +110,9 @@ curl http://127.0.0.1:8787/health
 curl http://127.0.0.1:8787/v1/models
 ```
 
+模型列表会在 Codex 模型目录之外包含 `gpt-6.3-astra` 等 GPT-6 系列模型 ID。
+列出某个 ID 不代表当前 Codex 账号一定有权使用它。
+
 根路径说明页：
 
 ```bash

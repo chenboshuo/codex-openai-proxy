@@ -30,9 +30,10 @@ import {
 } from "./transform.js";
 import type { CodexEvent, OpenAIChatCompletionsRequest, OpenAIResponsesRequest } from "./types.js";
 
-// Known OpenAI GPT-6 / 6.1 model IDs are lowercase. Keep these visible even when
+// Known OpenAI GPT-6 family model IDs are lowercase. Keep these visible even when
 // the Codex model catalog has not yet listed them for this client version.
 const GPT_6_MODEL_IDS = [
+  "gpt-6.3-astra",
   "gpt-6-astra",
   "gpt-6.1-sol",
   "gpt-6.1-terra",
